@@ -5,12 +5,10 @@
 Notas
 
 Datas importantes
-
 - 03/10/2016 - Prova 1
-
 - 26/10/2016 - Seminários
-
 - 05/12/2016 - Prova 2
+
 
 Notas de aulas
 
