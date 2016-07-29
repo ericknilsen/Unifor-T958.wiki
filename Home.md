@@ -16,8 +16,7 @@
 
 
 ### Trabalhos
-
-### Seminários
+- Seminários
  
 ### Exercícios
 
@@ -28,7 +27,6 @@
 
 ### Links externos
 
-- História da Internet
-- Surgimento e evolução da Internet
-- Como funciona a Internet (Parte 1)
-- Como funciona a Internet (Parte 2)
+- [História da Internet](https://www.youtube.com/watch?v=A5dD2x2iQx8)
+- [Como funciona a Internet (Parte 1)](https://www.youtube.com/watch?v=HNQD0qJ0TC4)
+- [Como funciona a Internet (Parte 2)](https://www.youtube.com/watch?v=C5qNAT_j63M)
