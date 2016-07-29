@@ -2,7 +2,7 @@
 
 [Plano de ensino](https://drive.google.com/file/d/0B8K4IyiBSlnNeTZXUzVSVzE1bFk/view)
 
-Notas
+**Notas**
 
 Datas importantes
 - 03/10/2016 - Prova 1
