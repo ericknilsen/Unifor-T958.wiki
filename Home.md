@@ -13,3 +13,22 @@
 ### Notas de aulas
 
 [Aula 00 - Apresentação da disciplina](https://docs.google.com/presentation/d/1JgjcR8rd7NmI8gK4-TLZ4EyjYXyGtC__58cTmasLTMk/edit?usp=sharing)
+
+
+### Trabalhos
+
+### Seminários
+ 
+### Exercícios
+
+- Lista 1 - Introdução às redes de computadores
+- Lista 2 - Camada de aplicação
+- Lista 3 - Camada de transporte
+- Lista 4 - Camada de rede
+
+### Links externos
+
+- História da Internet
+- Surgimento e evolução da Internet
+- Como funciona a Internet (Parte 1)
+- Como funciona a Internet (Parte 2)
