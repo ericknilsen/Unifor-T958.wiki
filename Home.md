@@ -13,6 +13,7 @@
 ### Notas de aulas
 
 [Aula 00 - Apresentação da disciplina](https://docs.google.com/presentation/d/1JgjcR8rd7NmI8gK4-TLZ4EyjYXyGtC__58cTmasLTMk/edit?usp=sharing)
+
 [Aula 01 - Introdução às redes de computadores (Parte 1)](https://docs.google.com/presentation/d/12ahh8Xc6dpGqp_ItflWTPPaoh61-aKSmsqbxsEEcCgQ/edit?usp=sharing)
 
 
