@@ -16,6 +16,21 @@
 
 [Aula 01 - Introdução às redes de computadores (Parte 1)](https://docs.google.com/presentation/d/12ahh8Xc6dpGqp_ItflWTPPaoh61-aKSmsqbxsEEcCgQ/edit?usp=sharing)
 
+Aula 02 - Introdução às redes de computadores (Parte 2)
+
+Aula 03 - A camada de aplicação (Parte 1)
+
+Aula 04 - A camada de aplicação (Parte 2)
+
+Aula 05 - A camada de transporte (Parte 1)
+
+Aula 06 - A camada de transporte (Parte 2)
+
+Aula 07 - A camada de rede (Parte 1)
+
+Aula 08 - A camada de rede (Parte 2)
+
+Aula 09 - A camada de rede (Parte 3)
 
 ### Trabalhos
 - Seminários
