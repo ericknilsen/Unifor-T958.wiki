@@ -34,7 +34,7 @@ Aula 08 - A camada de rede (Parte 2)
 Aula 09 - A camada de rede (Parte 3)
 
 ### Trabalhos
-- Seminários
+- [Seminários](https://docs.google.com/document/d/1aAdJmZ0YPmkT0p5TEdXx6TgwADLUO3vBBV69W7aqpXI/edit?usp=sharing)
  
 ### Exercícios
 
