@@ -12,14 +12,15 @@ $ sudo apt-get install proftpd
 $ sudo apt-get install gftp
 ```
 
-3) Crie um usuário para acessar exclusivamente o FTP
+3) Crie um usuário para acessar exclusivamente o FTP (opcional)
 
 ```shell
 $ sudo useradd -m -s /bin/false usuario_ftp
 $ sudo passwd usuario_ftp
 ```
 
-4) Configuração do servidor 
+4) Configuração do servidor (opcional) 
+
 O servidor pode ser configurado editando os parâmetros do arquivo abaixo:
 ```shell
 $ sudo nano /etc/proftpd/proftpd.conf
