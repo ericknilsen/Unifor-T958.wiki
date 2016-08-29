@@ -39,7 +39,7 @@ DefaultRoot   ~
 - _ServerIdent_: É a mensagem que é mostrada quando um usuário tenta se conectar ao servidor.
 - _ServerAdmin_: É o e-mail do administrador do servidor.
 - _ServerType_: É a forma como o ProFTPD vai executar. Valor inetd: o servidor irá executar apenas quando algum usuário estiver ativo. Valor standalone: o servidor irá executar o tempo todo. 
-- DefaultRoot: É o diretório que o usuário FTP terá acesso.
+- _DefaultRoot_: É o diretório que o usuário FTP terá acesso.
 
 Caso o arquivo seja alterado, o servidor FTP deve ser reiniciado:
 ```shell 
