@@ -33,16 +33,13 @@ ServerIdent   on "Mensagem para os usuarios"
 ServerAdmin   root@localhost
 ServerType    standalone
 DefaultRoot   ~
-RequireValidShell  off 
 ```
 
-- ServerName: É o nome do seu servidor. Ex.: Servidor FTP
-- ServerIdent: É a mensagem que é mostrada quando um usuário vai conectar no servidor.
-- ServerAdmin: É o e-mail do administrador do servidor.
-- ServerType: É a forma que o ProFTPD vai trabalhar.
-- DefaultRoot: É o diretório onde o usuário do FTP vai ter acesso.
-- RequireValidShell: Diz se o usuário precisa ter um shell válido. Ex.: bash, sh, csh...
-
+- _ServerName_: É o nome do seu servidor. Ex.: Servidor FTP
+- _ServerIdent_: É a mensagem que é mostrada quando um usuário tenta se conectar ao servidor.
+- _ServerAdmin_: É o e-mail do administrador do servidor.
+- _ServerType_: É a forma como o ProFTPD vai executar. Valor inetd: o servidor irá executar apenas quando algum usuário estiver ativo. Valor standalone: o servidor irá executar o tempo todo. 
+- DefaultRoot: É o diretório que o usuário FTP terá acesso.
 
 Caso o arquivo seja alterado, o servidor FTP deve ser reiniciado:
 ```shell 
