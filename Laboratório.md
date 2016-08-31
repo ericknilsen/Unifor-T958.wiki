@@ -9,30 +9,26 @@ $ sudo npm install -g json-server
 2) Criação do arquivo _db.json_ para representar uma lista de recursos no servidor
 
 ```json
-{"livros":
-[
+{"livros":[
   {
     "isbn" : "978-0641723445",
     "titulo" : "The Lightning Thief",
     "autor" : "Rick Riordan",
     "preco" : 12.50
-  }
-,
+  },
   {
     "isbn" : "978-1423103349",  
     "titulo" : "The Sea of Monsters",
     "autor" : "Rick Riordan", 
     "preco" : 6.49
-  }
-,
+  },
   {
     "isbn" : "978-1857995879",   
     "titulo" : "Sophie's World : The Greek Philosophers",
     "autor" : "Jostein Gaarder",
     "preco" : 3.07
   }
-]
-}
+]}
 ```
 
 3) 
