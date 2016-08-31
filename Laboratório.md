@@ -42,7 +42,7 @@ $ json-server --watch db.json
 
 4) Acesso ao recurso
 
- http://localhost:3000/livros/1
+ [http://localhost:3000/livros/1](http://localhost:3000/livros/1)
 
 5) Criação de um cliente para consumir o recurso com base [neste exemplo](https://github.com/ericknilsen/Unifor-T958/tree/master/ClienteWeb)
 
