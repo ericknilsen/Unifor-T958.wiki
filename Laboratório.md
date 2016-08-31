@@ -11,18 +11,21 @@ $ sudo npm install -g json-server
 ```json
 {"livros":[
   {
+    "id" : 1,
     "isbn" : "978-0641723445",
     "titulo" : "The Lightning Thief",
     "autor" : "Rick Riordan",
     "preco" : 12.50
   },
   {
+    "id" : 2,
     "isbn" : "978-1423103349",  
     "titulo" : "The Sea of Monsters",
     "autor" : "Rick Riordan", 
     "preco" : 6.49
   },
   {
+    "id" : 3,
     "isbn" : "978-1857995879",   
     "titulo" : "Sophie's World : The Greek Philosophers",
     "autor" : "Jostein Gaarder",
@@ -31,7 +34,17 @@ $ sudo npm install -g json-server
 ]}
 ```
 
-3) 
+3) Execução do servidor
+
+```shell
+$ json-server --watch db.json
+```
+
+4) Acesso ao recurso
+
+ http://localhost:3000/livros/1
+
+5) Criação de um cliente para consumir o recurso com base [neste exemplo](https://github.com/ericknilsen/Unifor-T958/tree/master/ClienteWeb)
 
 ### FTP
 
