@@ -3,12 +3,12 @@
 1) Instalação de um servidor Web
 
 Instale o node:
-
 ```shell
 curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
 sudo apt-get install -y nodejs
 ```
 
+Instale o json-server
 ```shell
 $ sudo npm install -g json-server
 ```
