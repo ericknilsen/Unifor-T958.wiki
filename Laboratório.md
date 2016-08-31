@@ -9,6 +9,7 @@ $ sudo npm install -g json-server
 2) Criação do arquivo _db.json_ para representar uma lista de recursos no servidor
 
 ```json
+{"livros":
 [
   {
     "isbn" : "978-0641723445",
@@ -31,8 +32,10 @@ $ sudo npm install -g json-server
     "preco" : 3.07
   }
 ]
+}
 ```
 
+3) 
 
 ### FTP
 
