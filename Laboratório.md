@@ -49,15 +49,15 @@ $ json-server --watch db.json
 
 OBS: Em caso de erro 'promise is not defined' ao realizar uma requsição POST, faça o seguinte:
 
-Instale o es6-promise:
+- Instale o es6-promise:
 
 ```script
 $ npm install es6-promise --save
 ```
 
-Edite o arquivo: _/usr/local/lib/node_modules/json-server/node_modules/lowdb/lib/file-async.js_
+- Edite o arquivo: _/usr/local/lib/node_modules/json-server/node_modules/lowdb/lib/file-async.js_
 
-Inclua a linha _require('es6-promise').polyfill()_ no início do arquivo.
+- Inclua a linha _require('es6-promise').polyfill()_ no início do arquivo.
 
 
 
