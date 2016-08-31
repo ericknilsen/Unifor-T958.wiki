@@ -28,7 +28,7 @@ $ sudo npm install -g json-server
     "isbn" : "978-1857995879",   
     "titulo" : "Sophie's World : The Greek Philosophers",
     "autor" : "Jostein Gaarder",
-    "price" : 3.07
+    "preco" : 3.07
   }
 ]
 ```
