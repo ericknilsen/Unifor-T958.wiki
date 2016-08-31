@@ -67,8 +67,7 @@ $ npm install es6-promise --save
 - Inclua a linha _require('es6-promise').polyfill()_ no início do arquivo.
 
 
-**EXERCÍCIO**
-Implemente os métodos para atualização e remoção de um recurso, utilizando os verbos PUT e DELETE do HTTP.
+**EXERCÍCIO**: Implemente os métodos para atualização e remoção de um recurso, utilizando os verbos PUT e DELETE do HTTP.
 
 
 ### FTP
