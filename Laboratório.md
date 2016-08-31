@@ -93,3 +93,8 @@ Caso o arquivo seja alterado, o servidor FTP deve ser reiniciado:
 ```shell 
 $ sudo etc/init.d/proftpd restart
 ```
+
+
+### Referências
+
+- [http://jsonplaceholder.typicode.com/](http://jsonplaceholder.typicode.com/)
