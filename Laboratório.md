@@ -46,6 +46,23 @@ $ json-server --watch db.json
 
 5) Criação de um cliente para consumir o recurso com base [neste exemplo](https://github.com/ericknilsen/Unifor-T958/tree/master/ClienteWeb)
 
+
+OBS: Em caso de erro 'promise is not defined' ao realizar uma requsição POST, faça o seguinte:
+
+Instale o es6-promise:
+
+```script
+$ npm install es6-promise --save
+```
+
+Edite o arquivo: _/usr/local/lib/node_modules/json-server/node_modules/lowdb/lib/file-async.js_
+
+Inclua a linha _require('es6-promise').polyfill()_ no início do arquivo.
+
+
+
+
+
 ### FTP
 
 1) Instalação de um servidor FTP
