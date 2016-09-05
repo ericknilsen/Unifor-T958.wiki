@@ -165,6 +165,37 @@ $ chmod +x fake_smtp.py
 $ sudo ./fake_smtp.py
 ```
 
+3) Em outra aba do terminal, execute o _DebuggingServer_ para visualizar as respostas do servidor:
+
+```shell
+$ sudo python -m smtpd -n -c DebuggingServer localhost:25
+```
+
+4) Teste o servidor SMTP:
+
+```
+$ telnet localhost 25
+Trying 127.0.0.1...
+Connected to localhost.localdomain.
+Escape character is '^]'.
+220 localhost6.localdomain6 Python SMTP proxy version 0.2
+HELO localhost
+250 localhost6.localdomain6
+MAIL FROM: alice@test.com
+250 Ok
+RCPT TO: bob@test.com
+250 Ok
+DATA
+354 End data with .
+subject: Hello
+to: bob@test.com
+Olá Bob!
+.
+250 Ok
+QUIT
+221 Bye
+Connection closed by foreign host.
+```
 
 ### Referências
 
