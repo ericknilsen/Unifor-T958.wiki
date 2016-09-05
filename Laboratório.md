@@ -118,7 +118,55 @@ Caso o arquivo seja alterado, o servidor FTP deve ser reiniciado:
 $ sudo etc/init.d/proftpd restart
 ```
 
+5) Utilize o cliente _gftp_ para acessar o servidor _proftpd_:
+- Máquina: localhost
+- Porta: 21
+- Usuário: <usuário do sistema operacional>
+- Senha: <senha do sistema operacional>
+
+**EXERCÍCIO**: Escolha um colega de classe para troca de arquivos entre máquinas distintas. 
+OBS: você pode criar um usuário no sistema operacional exclusivo para as credenciais de acesso via ftp.
+
+### SMTP
+
+
+1) Crie um servidor SMTP fake em python
+
+```python
+
+#!/usr/bin/env python
+"""Um servidor SMTP fake."""
+
+import smtpd
+import asyncore
+
+class FakeSMTPServer(smtpd.SMTPServer):
+    """Servidor fake SMTP"""
+
+    def __init__(*args, **kwargs):
+        print "Rodando um servidor fake SMTP na porta 80"
+        smtpd.SMTPServer.__init__(*args, **kwargs)
+
+    def process_message(*args, **kwargs):
+        pass
+
+if __name__ == "__main__":
+    smtp_server = FakeSMTPServer(('localhost', 25), None)
+    try:
+        asyncore.loop()
+    except KeyboardInterrupt:
+        smtp_server.close()
+```
+
+2) Inicie o servidor:
+
+```shell
+$ chmod +x fake_smtp.py
+$ sudo ./fake_smtp.py
+```
+
 
 ### Referências
 
 - [http://jsonplaceholder.typicode.com/](http://jsonplaceholder.typicode.com/)
+- https://muffinresearch.co.uk/fake-smtp-server-with-python/
