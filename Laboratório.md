@@ -130,7 +130,7 @@ OBS: você pode criar um usuário no sistema operacional exclusivo para as crede
 ### SMTP
 
 
-1) Crie um servidor SMTP fake em python
+1) Crie o arquivo _fake_smtp.py_ com o conteúdo:
 
 ```python
 
