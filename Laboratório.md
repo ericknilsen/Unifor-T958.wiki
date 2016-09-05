@@ -121,11 +121,11 @@ $ sudo etc/init.d/proftpd restart
 5) Utilize o cliente _gftp_ para acessar o servidor _proftpd_:
 - Máquina: localhost
 - Porta: 21
-- Usuário: <usuário do sistema operacional>
-- Senha: <senha do sistema operacional>
+- Usuário: \<usuário do sistema operacional\>
+- Senha: \<senha do sistema operacional\>
 
 **EXERCÍCIO**: Escolha um colega de classe para troca de arquivos entre máquinas distintas. 
-OBS: você pode criar um usuário no sistema operacional exclusivo para as credenciais de acesso via ftp.
+OBS: você pode criar um usuário no sistema operacional exclusivo para as credenciais de acesso via FTP, caso não queira fornecer as credenciais do seu usuário.
 
 ### SMTP
 
