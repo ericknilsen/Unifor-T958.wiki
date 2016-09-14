@@ -200,10 +200,10 @@ Connection closed by foreign host.
 ### DNS
 
 1) Faça uma consulta a um servidor DNS usando o _nslookup_
-- Formato: nslookup -type=<tipo entrada> <domínio>
+- Formato: nslookup -type=\<tipo entrada\> \<domínio\>
 
 ```shell
-$ _nslookup_ -type=a www.google.com
+$ nslookup -type=a www.google.com
 ```
 
 **EXERCÍCIO**: Execute o comando para os outros tipos vistos em sala (MX, NS, CNAME) e interprete os resultados obtidos.
