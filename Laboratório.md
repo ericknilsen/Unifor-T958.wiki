@@ -197,6 +197,27 @@ QUIT
 Connection closed by foreign host.
 ```
 
+
+### Socket
+
+1) Baixe os arquivos no [repositório](https://github.com/ericknilsen/Unifor-T958/tree/master/Socket)
+
+2) Altere a variável _ip_ para o endereço ip do servidor
+
+Obs: Obtenha o endereço IPV4 com o comando _ifconfig_
+
+3) Inicie o servidor em um terminal:
+
+```shell
+$ python servidorTCP.py
+```
+
+4) Abra outro terminal e execute o cliente:
+
+```shell
+$ python clienteTCP.py
+```
+
 ### Referências
 
 - [http://jsonplaceholder.typicode.com/](http://jsonplaceholder.typicode.com/)
