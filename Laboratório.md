@@ -197,6 +197,17 @@ QUIT
 Connection closed by foreign host.
 ```
 
+### DNS
+
+1) Faça uma consulta a um servidor DNS usando o _nslookup_
+- Formato: nslookup -type=<tipo entrada> <domínio>
+
+```shell
+$ _nslookup_ -type=a www.google.com
+```
+
+**EXERCÍCIO**: Execute o comando para os outros tipos vistos em sala (MX, NS, CNAME) e interprete os resultados obtidos.
+
 
 ### Socket
 
@@ -224,9 +235,6 @@ $ python clienteTCP.py
 Escolha um colega de sala para trocar mensagens entre cliente e servidor
 - Forneça ao colega seu endereço ip, obtido através do comando ifconfig
 - Faça o servidor mostrar o endereço ip dos clientes que o acessam
-
-
-
 
 
 ### Referências
