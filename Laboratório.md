@@ -218,6 +218,17 @@ $ python servidorTCP.py
 $ python clienteTCP.py
 ```
 
+**EXERCÍCIO**: Complemente o exemplo para que o cliente possa enviar várias mensagens ao servidor após o recebimento de cada resposta. 
+- Critério de parada: envio do caracter . (ponto final)
+
+Escolha um colega de sala para trocar mensagens entre cliente e servidor
+- Forneça ao colega seu endereço ip, obtido através do comando ifconfig
+- Faça o servidor mostrar o endereço ip dos clientes que o acessam
+
+
+
+
+
 ### Referências
 
 - [http://jsonplaceholder.typicode.com/](http://jsonplaceholder.typicode.com/)
