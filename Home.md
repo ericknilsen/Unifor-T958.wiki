@@ -7,7 +7,7 @@
 ### Datas importantes
 - 26/09/2016 - Seminários
 - 03/10/2016 - Prova 1
-- 16/11/2016 - Prova 2
+- 07/11/2016 - Prova 2
 - 05/12/2016 - Prova 3
 
 
