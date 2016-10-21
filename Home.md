@@ -8,6 +8,7 @@
 - 26/09/2016 - Seminários
 - 03/10/2016 - Prova 1
 - 07/11/2016 - Prova 2
+- 23/11/2016 - Trabalho de Implementação
 - 05/12/2016 - Prova 3
 
 
