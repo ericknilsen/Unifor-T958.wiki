@@ -30,7 +30,7 @@
 
 [Aula 07 - A camada de rede (Parte 1)](https://docs.google.com/presentation/d/1q4qnKAA-aOh3gptI36neBL8MOp9eHU-9mFuwsaMb38A/edit?usp=sharing)
 
-Aula 08 - A camada de rede (Parte 2)
+[Aula 08 - A camada de rede (Parte 2)](https://docs.google.com/presentation/d/1CXVD6FsK2eKhKKdPxfSQqpgW7Uk1ex3jmuyGC6advnM/edit?usp=sharing)
 
 Aula 09 - A camada de rede (Parte 3)
 
