@@ -32,7 +32,7 @@
 
 [Aula 08 - A camada de rede (Parte 2)](https://docs.google.com/presentation/d/1CXVD6FsK2eKhKKdPxfSQqpgW7Uk1ex3jmuyGC6advnM/edit?usp=sharing)
 
-[Aula 09 - A camada de rede (Parte 3)](https://docs.google.com/document/d/18ezoDgt9p22O_nd0WFNszmHw1Z--1yZxwZPdLRntvA0/edit?usp=sharing)
+Aula 09 - A camada de rede (Parte 3)
 
 ### Trabalhos
 - [Seminários](https://docs.google.com/document/d/1aAdJmZ0YPmkT0p5TEdXx6TgwADLUO3vBBV69W7aqpXI/edit?usp=sharing)
@@ -43,7 +43,7 @@
 - [Lista 1 - Introdução às redes de computadores](https://docs.google.com/document/d/1WVZLaSJMbW3_TMuoUT9c-rjnbJMihotG1gueb5Vchog/edit?usp=sharing)
 - [Lista 2 - Camada de aplicação](https://docs.google.com/document/d/1hvMvBWuFvJDtH6muwGmDwJmvj426cVbhgmZsKKALIp8/edit?usp=sharing)
 - [Lista 3 - Camada de transporte](https://docs.google.com/document/d/1HRtQFPOZKyGGCpYxxDhx66NF6fVUCOli9SNG5iXiTT8/edit?usp=sharing)
-- Lista 4 - Camada de rede
+- [Lista 4 - Camada de rede](https://docs.google.com/document/d/18ezoDgt9p22O_nd0WFNszmHw1Z--1yZxwZPdLRntvA0/edit?usp=sharing)
 
 ### Links externos
 
