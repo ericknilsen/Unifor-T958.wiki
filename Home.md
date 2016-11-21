@@ -32,7 +32,7 @@
 
 [Aula 08 - A camada de rede (Parte 2)](https://docs.google.com/presentation/d/1CXVD6FsK2eKhKKdPxfSQqpgW7Uk1ex3jmuyGC6advnM/edit?usp=sharing)
 
-Aula 09 - A camada de rede (Parte 3)
+[Aula 09 - A camada de rede (Parte 3)](https://docs.google.com/document/d/18ezoDgt9p22O_nd0WFNszmHw1Z--1yZxwZPdLRntvA0/edit?usp=sharing)
 
 ### Trabalhos
 - [Seminários](https://docs.google.com/document/d/1aAdJmZ0YPmkT0p5TEdXx6TgwADLUO3vBBV69W7aqpXI/edit?usp=sharing)
