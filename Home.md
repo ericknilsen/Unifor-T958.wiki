@@ -1,12 +1,12 @@
 ## T958 - Redes de Computadores
 
-### Plano de ensino
+### [Plano de ensino](https://drive.google.com/file/d/0B8K4IyiBSlnNQmVLZXk1YUxBeUU/view?usp=sharing)
 
 ### Notas
 
 ### Datas importantes
-- 07/02/2017 - Seminários
-- 23/02/2017 - Prova 1
+- 07/03/2017 - Seminários
+- 23/03/2017 - Prova 1
 - 01/06/2017 - Trabalho de implementação
 - 08/06/2017 - Prova 2
 
