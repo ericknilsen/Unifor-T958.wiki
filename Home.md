@@ -5,7 +5,8 @@
 ### Notas
 
 ### Datas importantes
-- 25/02/2017 - Seminários
+- 07/02/2017 - Seminários
+- 23/02/2017 - Prova 1
 - 01/06/2017 - Trabalho de implementação
 - 08/06/2017 - Prova 2
 
