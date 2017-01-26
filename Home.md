@@ -12,7 +12,7 @@
 
 ### Notas de aulas
 
-Aula 00 - Apresentação da disciplina
+[Aula 00 - Apresentação da disciplina](https://docs.google.com/presentation/d/1kUNzP95pkdLEISrrYnzhxuEm87RuVATt5ZcP-aapM8s/edit?usp=sharing)
 
 Aula 01 - Introdução às redes de computadores (Parte 1)
 
