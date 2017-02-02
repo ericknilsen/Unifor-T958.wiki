@@ -14,7 +14,7 @@
 
 [Aula 00 - Apresentação da disciplina](https://docs.google.com/presentation/d/1kUNzP95pkdLEISrrYnzhxuEm87RuVATt5ZcP-aapM8s/edit?usp=sharing)
 
-Aula 01 - Introdução às redes de computadores (Parte 1)
+[Aula 01 - Introdução às redes de computadores (Parte 1)](https://docs.google.com/presentation/d/1WDFIF_QM4QgzUFcXKj2WeknE52Sb59qGhn9h15TWOPs/edit?usp=sharing)
 
 Aula 02 - Introdução às redes de computadores (Parte 2)
 
