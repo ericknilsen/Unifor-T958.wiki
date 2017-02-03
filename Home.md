@@ -7,8 +7,8 @@
 ### Datas importantes
 - 07/03/2017 - Seminários
 - 23/03/2017 - Prova 1
-- 01/06/2017 - Trabalho de implementação
-- 08/06/2017 - Prova 2
+- 25/04/2017 - Prova 2
+- 08/06/2017 - Prova 3
 
 ### Notas de aulas
 
