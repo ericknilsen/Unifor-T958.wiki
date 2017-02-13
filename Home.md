@@ -2,7 +2,7 @@
 
 ### [Plano de ensino](https://drive.google.com/file/d/0B8K4IyiBSlnNQmVLZXk1YUxBeUU/view?usp=sharing)
 
-### Notas
+### [Notas](https://docs.google.com/spreadsheets/d/1yRJvHXsJYc4LR-GEPlLkAenaR94ElRqxBP0sqDsY090/edit?usp=sharing)
 
 ### Datas importantes
 - 07/03/2017 - Seminários
