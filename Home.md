@@ -38,7 +38,7 @@ Aula 09 - A camada de rede (Parte 3)
  
 ### Exercícios
 
-- Lista 1 - Introdução às redes de computadores
+- [Lista 1 - Introdução às redes de computadores](https://docs.google.com/document/d/1hbU4qJc-JsQIGFZkOfy9GrOeCRsNcHhMi2-lBorW5j8/edit?usp=sharing)
 - Lista 2 - Camada de aplicação
 - Lista 3 - Camada de transporte
 - Lista 4 - Camada de rede
