@@ -6,7 +6,7 @@
 
 ### Datas importantes
 - 07/03/2017 - Seminários
-- 23/03/2017 - Prova 1
+- 28/03/2017 - Prova 1
 - 25/04/2017 - Prova 2
 - 08/06/2017 - Prova 3
 
@@ -20,7 +20,7 @@
 
 [Aula 03 - A camada de aplicação (Parte 1)](https://docs.google.com/presentation/d/15er5uubYMvtYenNvYugO63SN2ht_ALmUYpHSOQfY7nc/edit?usp=sharing)
 
-Aula 04 - A camada de aplicação (Parte 2)
+[Aula 04 - A camada de aplicação (Parte 2)](https://docs.google.com/presentation/d/1l5UHcVuLvvddX5oPgIK-AYeQmvqELJgrD101MXk4DL8/edit?usp=sharing)
 
 Aula 05 - A camada de transporte (Parte 1)
 
