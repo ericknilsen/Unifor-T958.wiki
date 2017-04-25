@@ -34,7 +34,7 @@ Aula 09 - A camada de rede (Parte 3)
 
 ### Trabalhos
 - Seminários
-- Implementação
+- [Relatório Wireshark](https://drive.google.com/file/d/0B8K4IyiBSlnNR3c0OFJ0WFJUSXM/view?usp=sharing)
  
 ### Exercícios
 
@@ -50,4 +50,5 @@ Aula 09 - A camada de rede (Parte 3)
 - [Como funciona a Internet (Parte 2)](https://www.youtube.com/watch?v=C5qNAT_j63M)
 
 Introdução ao Wireshark
-- [Wireshark-01](https://www.youtube.com/watch?v=8uZ9b71eaiQ)
+- [Wireshark-01](https://www.youtube.com/watch?v=BgOYSMHHNfE)
+- [Wireshark-02](https://www.youtube.com/watch?v=8uZ9b71eaiQ)
