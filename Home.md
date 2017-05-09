@@ -41,7 +41,7 @@ Aula 09 - A camada de rede (Parte 3)
 - [Lista 1 - Introdução às redes de computadores](https://docs.google.com/document/d/1hbU4qJc-JsQIGFZkOfy9GrOeCRsNcHhMi2-lBorW5j8/edit?usp=sharing)
 - [Lista 2 - Camada de aplicação](https://docs.google.com/document/d/1QCr6MQTBts9w8GAIgrnDinVN4plRyDo6CDFaSqTdSbo/edit?usp=sharing)
 - [Lista 3 - Camada de transporte](https://docs.google.com/document/d/16cWARa_owg0i4Z5nlMb4c-BRWyfH_wqORB8LJwUAysk/edit?usp=sharing)
-- Lista 4 - Camada de rede
+- [Lista 4 - Camada de rede](https://docs.google.com/document/d/1eg7R2H6Cwht1WhubE5IwEQUcWrcMuz7OWubd3C66Seg/edit?usp=sharing)
 
 ### Links externos
 
