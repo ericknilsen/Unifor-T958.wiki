@@ -26,7 +26,7 @@
 
 [Aula 06 - A camada de transporte (Parte 2)](https://docs.google.com/presentation/d/1-aZwca5yPCS30VguuWMLOtb-Yq5IEK-mE0a_OTdDyOc/edit?usp=sharing)
 
-Aula 07 - A camada de rede (Parte 1)
+[Aula 07 - A camada de rede (Parte 1)](https://docs.google.com/presentation/d/1IMl1_egn98-5SH1jJY1eLrc37PJeDtw2jR3fV1FejhU/edit?usp=sharing)
 
 Aula 08 - A camada de rede (Parte 2)
 
