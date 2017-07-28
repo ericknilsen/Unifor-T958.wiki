@@ -5,10 +5,10 @@
 ### [Notas]()
 
 ### Datas importantes
-- 07/03/2017 - Seminários
-- 28/03/2017 - Prova 1
-- 27/04/2017 - Prova 2
-- 06/06/2017 - Prova 3
+- 31/08/2017 - Seminários
+- 26/09/2017 - Prova 1
+- 07/11/2017 - Prova 2
+- 14/12/2017 - Prova 3
 
 ### Notas de aulas
 
