@@ -1,8 +1,8 @@
 ## T958 - Redes de Computadores
 
-### [Plano de ensino]()
+### Plano de ensino
 
-### [Notas]()
+### Notas
 
 ### Datas importantes
 - 31/08/2017 - Seminários
