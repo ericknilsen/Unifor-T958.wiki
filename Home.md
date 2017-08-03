@@ -2,7 +2,7 @@
 
 ### [Plano de ensino](https://drive.google.com/file/d/0B8K4IyiBSlnNZGNoblVhZ1d4TGc/view?usp=sharing)
 
-### Notas
+### [Notas](https://docs.google.com/spreadsheets/d/1YQ_eBIS9-uvefbNdZkdPUlQqwcgk6oxZQXl7n9eyqCM/edit?usp=sharing)
 
 ### Datas importantes
 - 31/08/2017 - Seminários
@@ -43,7 +43,7 @@ Aula 09 - A camada de rede (Parte 3)
 - Lista 4 - Camada de rede
 
 ### Links externos
-
+- [Exercícios de sala](https://www.classmarker.com)
 - [História da Internet](https://www.youtube.com/watch?v=A5dD2x2iQx8)
 - [Como funciona a Internet (Parte 1)](https://www.youtube.com/watch?v=HNQD0qJ0TC4)
 - [Como funciona a Internet (Parte 2)](https://www.youtube.com/watch?v=C5qNAT_j63M)
