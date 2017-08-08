@@ -16,7 +16,7 @@
 
 [Aula 01 - Introdução às redes de computadores (Parte 1)](https://docs.google.com/presentation/d/1EP7dKCYvL-4APZxWe1Pc9FjKYK_2pXG082AKUnbgl9E/edit?usp=sharing)
 
-Aula 02 - Introdução às redes de computadores (Parte 2)
+[Aula 02 - Introdução às redes de computadores (Parte 2)](https://docs.google.com/presentation/d/1ShJtBFD4YdcM1wjW7qkyWc-vtPvBAKAwRdl7bwElyHw/edit?usp=sharing)
 
 Aula 03 - A camada de aplicação (Parte 1)
 
