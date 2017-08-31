@@ -1,3 +1,31 @@
+### Criando uma máquina virtual
+
+1) Instale o [Oracle VirtualBox](http://www.oracle.com/technetwork/pt/server-storage/virtualbox/downloads/index.html)
+
+2) Faça o download do [Lubuntu](http://lubuntu.br.uptodown.com/ubuntu)
+
+3) Crie uma nova máquina virtual e siga os passos para instalação do Lubuntu
+
+4) No terminal, execute os seguintes comandos:
+
+```shell
+$ sudo apt-get update
+$ sudo apt-get upgrade
+$ sudo apt-get install gcc
+$ sudo apt-get install make
+```
+
+5) Na máquina virtual, acesse o menu Dispositivos -> Inserir imagem do CD dos adicionais para convidado...
+ 
+6) No terminal, navegue até o diretório montado e digite
+
+```shell
+$ sudo ./VBoxLinuxAdditions.run
+```
+
+7) Reinicie a VM
+
+
 ### HTTP
 
 1) Instalação de um servidor Web
