@@ -79,7 +79,13 @@ $ json-server --watch db.json
 
  [http://localhost:3000/livros/1](http://localhost:3000/livros/1)
 
-5) Criação de um cliente para consumir o recurso com base [neste exemplo](https://github.com/ericknilsen/Unifor-T958/tree/master/ClienteWeb)
+5) Instalação do editor VSCode
+
+```shell
+$ wget -O VSCode.tar.gz https://go.microsoft.com/fwlink/?LinkID=620884; 
+```
+
+6) Criação de um cliente para consumir o recurso com base [neste exemplo](https://github.com/ericknilsen/Unifor-T958/tree/master/ClienteWeb)
 
 
 OBS: Em caso de erro 'promise is not defined' ao realizar uma requsição POST, faça o seguinte:
