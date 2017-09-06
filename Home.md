@@ -20,7 +20,7 @@
 
 [Aula 03 - A camada de aplicação (Parte 1)](https://docs.google.com/presentation/d/1Lqkgpu4Ul0seE5XiKRA4TnHgePwt-bLxpsoqHOJVcLo/edit?usp=sharing)
 
-Aula 04 - A camada de aplicação (Parte 2)
+[Aula 04 - A camada de aplicação (Parte 2)](https://docs.google.com/presentation/d/1EBJwXqr66BwousFy_wahEGQ4rHmuc5-N9ITI1feGSb4/edit?usp=sharing)
 
 Aula 05 - A camada de transporte (Parte 1)
 
@@ -38,7 +38,7 @@ Aula 09 - A camada de rede (Parte 3)
 ### Exercícios
 
 - [Lista 1 - Introdução às redes de computadores](https://docs.google.com/document/d/1TmZ0xMKAMT5JeIMABXLwiGRDB8GFhrqqCgsPZpZQ-mM/edit?usp=sharing)
-- Lista 2 - Camada de aplicação
+- [Lista 2 - Camada de aplicação](https://docs.google.com/document/d/1BEvjdVsYcvAj7XZ4GlY4HooQIkJ4ISElH6uKNZLLMv4/edit?usp=sharing)
 - Lista 3 - Camada de transporte
 - Lista 4 - Camada de rede
 
