@@ -5,7 +5,7 @@
 ### [Notas](https://docs.google.com/spreadsheets/d/1YQ_eBIS9-uvefbNdZkdPUlQqwcgk6oxZQXl7n9eyqCM/edit?usp=sharing)
 
 ### Datas importantes
-- 14/09/2017 - Seminários
+- 19/09/2017 - Seminários
 - 26/09/2017 - Prova 1
 - 07/11/2017 - Prova 2
 - 14/12/2017 - Prova 3
