@@ -121,8 +121,8 @@ $ sudo apt-get install gftp
 3) Crie um usuário para acessar exclusivamente o FTP (opcional)
 
 ```shell
-$ sudo useradd -m -s /bin/false usuario_ftp
-$ sudo passwd usuario_ftp
+$ sudo useradd -m -s /bin/false ftp
+$ sudo passwd ftp
 ```
 
 4) Configuração do servidor (opcional) 
