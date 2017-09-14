@@ -120,13 +120,6 @@ $ sudo apt-get install gftp
 
 3) Criação de um usuário para acessar exclusivamente o FTP 
 
-- Crie um diretório para compartilhar arquivos:
-
-```shell
-$ cd /home
-$ sudo mkdir FTP-shared
-```
-
 - Adicione um usuário e senha:
 
 ```shell
@@ -177,7 +170,7 @@ DefaultRoot   ~
 - _DefaultRoot_: É o diretório que o usuário FTP terá acesso.
 
 
-- Inclua o caminho _/home/FTP-shared_ em _DefaultRoot_
+- Inclua o caminho _/home/userftp_ em _DefaultRoot_
 
 - Em seguida, o servidor FTP deve ser reiniciado:
 ```shell 
