@@ -191,7 +191,7 @@ $ sudo /etc/init.d/proftpd restart
 - Senha: \<senha de userftp\> ou \<senha do sistema operacional\>
 
 **EXERCÍCIO**: Escolha um colega de classe para troca de arquivos entre máquinas distintas. 
-OBS: você pode criar um usuário no sistema operacional exclusivo para as credenciais de acesso via FTP, caso não queira fornecer as credenciais do seu usuário.
+OBS: configure a rede da máquina virtual para o modo bridge.
 
 ### SMTP
 
