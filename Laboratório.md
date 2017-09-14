@@ -129,7 +129,7 @@ $ sudo passwd labftp
 
 O servidor pode ser configurado editando os parâmetros do arquivo abaixo:
 ```shell
-$ sudo nano /etc/proftpd/proftpd.conf
+$ sudo gedit /etc/proftpd/proftpd.conf
 ```
 
 Alguns campos importantes:
