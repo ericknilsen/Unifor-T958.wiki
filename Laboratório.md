@@ -118,14 +118,32 @@ $ sudo apt-get install proftpd
 $ sudo apt-get install gftp
 ```
 
-3) Crie um usuário para acessar exclusivamente o FTP (opcional)
+3) Criação de um usuário para acessar exclusivamente o FTP 
+
+- Crie um diretório para compartilhar arquivos:
 
 ```shell
-$ sudo useradd -m -s /bin/false labftp
-$ sudo passwd labftp
+$ cd /home
+$ sudo mkdir FTP-shared
 ```
 
-4) Configuração do servidor (opcional) 
+- Adicione um usuário e senha:
+
+```shell
+$ sudo useradd -m -s /bin/false userftp
+$ sudo passwd userftp
+```
+
+- Edite o arquivo:
+
+```shell
+$ sudo gedit /etc/shells
+```
+
+- Adicione a linha abaixo no fim do arquivo:
+/bin/false
+
+4) Configuração do servidor  
 
 O servidor pode ser configurado editando os parâmetros do arquivo abaixo:
 ```shell
@@ -147,13 +165,16 @@ DefaultRoot   ~
 - _ServerType_: É a forma como o ProFTPD vai executar. Valor inetd: o servidor irá executar apenas quando algum usuário estiver ativo. Valor standalone: o servidor irá executar o tempo todo. 
 - _DefaultRoot_: É o diretório que o usuário FTP terá acesso.
 
-Caso o arquivo seja alterado, o servidor FTP deve ser reiniciado:
+
+- Inclua o caminho _/home/FTP-shared_ em _DefaultRoot_
+
+- Em seguida, o servidor FTP deve ser reiniciado:
 ```shell 
 $ sudo /etc/init.d/proftpd restart
 ```
 
 5) Utilize o cliente _gftp_ para acessar o servidor _proftpd_:
-- Máquina: localhost
+- Máquina: ftp://localhost
 - Porta: 21
 - Usuário: \<usuário do sistema operacional\>
 - Senha: \<senha do sistema operacional\>
@@ -162,7 +183,6 @@ $ sudo /etc/init.d/proftpd restart
 OBS: você pode criar um usuário no sistema operacional exclusivo para as credenciais de acesso via FTP, caso não queira fornecer as credenciais do seu usuário.
 
 ### SMTP
-
 
 1) Crie o arquivo _fake_smtp.py_ com o conteúdo:
 
