@@ -134,6 +134,12 @@ $ sudo useradd -m -s /bin/false userftp
 $ sudo passwd userftp
 ```
 
+- Verifique se o novo usuário foi incluído: 
+
+```shell
+sudo gedit /etc/passwd
+```
+
 - Edite o arquivo:
 
 ```shell
@@ -141,16 +147,21 @@ $ sudo gedit /etc/shells
 ```
 
 - Adicione a linha abaixo no fim do arquivo:
+
+```shell
 /bin/false
+```
 
 4) Configuração do servidor  
 
 O servidor pode ser configurado editando os parâmetros do arquivo abaixo:
+
 ```shell
 $ sudo gedit /etc/proftpd/proftpd.conf
 ```
 
 Alguns campos importantes:
+
 ```
 ServerName    "Nome para o seu servidor"
 ServerIdent   on "Mensagem para os usuarios"
@@ -176,8 +187,8 @@ $ sudo /etc/init.d/proftpd restart
 5) Utilize o cliente _gftp_ para acessar o servidor _proftpd_:
 - Máquina: ftp://localhost
 - Porta: 21
-- Usuário: \<usuário do sistema operacional\>
-- Senha: \<senha do sistema operacional\>
+- Usuário: \<userftp\> ou \<usuário do sistema operacional\>
+- Senha: \<senha de userftp\> ou \<senha do sistema operacional\>
 
 **EXERCÍCIO**: Escolha um colega de classe para troca de arquivos entre máquinas distintas. 
 OBS: você pode criar um usuário no sistema operacional exclusivo para as credenciais de acesso via FTP, caso não queira fornecer as credenciais do seu usuário.
