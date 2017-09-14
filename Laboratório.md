@@ -149,7 +149,7 @@ DefaultRoot   ~
 
 Caso o arquivo seja alterado, o servidor FTP deve ser reiniciado:
 ```shell 
-$ sudo etc/init.d/proftpd restart
+$ sudo /etc/init.d/proftpd restart
 ```
 
 5) Utilize o cliente _gftp_ para acessar o servidor _proftpd_:
