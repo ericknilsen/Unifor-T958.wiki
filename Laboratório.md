@@ -188,48 +188,13 @@ OBS: configure a rede da máquina virtual para o modo bridge.
 
 ### SMTP
 
-1) Crie o arquivo _fake_smtp.py_ com o conteúdo:
-
-```python
-
-#!/usr/bin/env python
-"""Um servidor SMTP fake."""
-
-import smtpd
-import asyncore
-
-class FakeSMTPServer(smtpd.SMTPServer):
-    """Servidor fake SMTP"""
-
-    def __init__(*args, **kwargs):
-        print "Rodando um servidor fake SMTP na porta 80"
-        smtpd.SMTPServer.__init__(*args, **kwargs)
-
-    def process_message(*args, **kwargs):
-        pass
-
-if __name__ == "__main__":
-    smtp_server = FakeSMTPServer(('localhost', 25), None)
-    try:
-        asyncore.loop()
-    except KeyboardInterrupt:
-        smtp_server.close()
-```
-
-2) Inicie o servidor:
-
-```shell
-$ chmod +x fake_smtp.py
-$ sudo ./fake_smtp.py
-```
-
-3) Em outra aba do terminal, execute o _DebuggingServer_ para visualizar as respostas do servidor:
+1) Em uma aba do terminal, inicie o servidor:
 
 ```shell
 $ sudo python -m smtpd -n -c DebuggingServer localhost:25
 ```
 
-4) Teste o servidor SMTP:
+2) Em outra aba do terminal, teste o servidor SMTP:
 
 ```
 $ telnet localhost 25
@@ -254,6 +219,9 @@ QUIT
 221 Bye
 Connection closed by foreign host.
 ```
+
+
+
 
 ### DNS
 
