@@ -287,7 +287,7 @@ $ python servidorTCP.py
 $ python clienteTCP.py
 ```
 
-**EXERCÍCIO**: Complemente o exemplo para que o cliente possa enviar várias mensagens ao servidor após o recebimento de cada resposta. 
+**EXERCÍCIO**: Complemente o exemplo para que o clienteTCP possa enviar várias mensagens ao servidorTCP após o recebimento de cada resposta. 
 - Critério de parada: envio do caracter . (ponto final)
 
 Escolha um colega de sala para trocar mensagens entre cliente e servidor
