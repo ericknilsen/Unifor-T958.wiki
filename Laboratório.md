@@ -220,7 +220,7 @@ QUIT
 Connection closed by foreign host.
 ```
 
-
+- Artigo: [Enviando emails pelo terminal usando o SendMail](https://www.vivaolinux.com.br/artigo/Enviando-emails-pelo-terminal)
 
 
 ### DNS
