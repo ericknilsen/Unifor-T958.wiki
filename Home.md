@@ -8,7 +8,7 @@
 - 19/09/2017 - Seminários
 - 28/09/2017 - Prova 1
 - 07/11/2017 - Prova 2
-- 14/12/2017 - Prova 3
+- 05/12/2017 - Prova 3
 
 ### Notas de aulas
 
