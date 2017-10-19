@@ -34,6 +34,7 @@ Aula 09 - A camada de rede (Parte 3)
 
 ### Trabalhos
 - [Seminários](https://docs.google.com/document/d/14CYf9sEaHW65TBznLMFEthybExB_6IBHg8_ZkX9s7xU/edit?usp=sharing)
+- Implementação: [especificação](https://docs.google.com/document/d/1xcvR3fIIyRiX5nYv-vkbUX1ZAlKoE6RkzgODh9trirs/edit?usp=sharing) e arquivos
  
 ### Exercícios
 
