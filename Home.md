@@ -8,6 +8,7 @@
 - 19/09/2017 - Seminários
 - 28/09/2017 - Prova 1
 - 07/11/2017 - Prova 2
+- 23/11/2017 - Trabalho de implementação
 - 05/12/2017 - Prova 3
 
 ### Notas de aulas
@@ -26,7 +27,7 @@
 
 [Aula 06 - A camada de transporte (Parte 2)](https://docs.google.com/presentation/d/1lkN4J40LG8yQRHUHK6lXAamohH8CDHXKwx8bBk7grX4/edit?usp=sharing)
 
-Aula 07 - A camada de rede (Parte 1)
+[Aula 07 - A camada de rede (Parte 1)](https://docs.google.com/presentation/d/1CU2qd4PadDFdq9QeNO5BWkaEPhQUN678k-Inn56o7go/edit?usp=sharing)
 
 Aula 08 - A camada de rede (Parte 2)
 
